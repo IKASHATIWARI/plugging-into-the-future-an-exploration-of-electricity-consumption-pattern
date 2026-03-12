@@ -66,9 +66,9 @@ This document serves as the central hub for the Phase 7 Documentation of the Ele
 
 ## 👥 Project Team
 
-* **Antas Kumar Dubey** – Team Lead
-* **Archit Dubey** – Member
-* **Ganesh Ramnayan Kanojiya** – Member
-* **Ganesh Mangalam Sinha** – Member
+* **Ikasha Tiwari** – Team Lead
+* **Ishika** – Member
+* **Indu Sharma** – Member
+* **Ipshita Pipil** – Member
 ---
 **End of Documentation Reference**
